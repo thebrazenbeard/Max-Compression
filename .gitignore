@@ -19,7 +19,6 @@ __pycache__/
 *.pyo
 
 # IDEs / OS
-.vscode/
 .vs/
 .idea/
 *.suo
@@ -79,3 +78,5 @@ research/test_cm
 bindings/python/libmaxcomp.so
 bindings/python/__pycache__/
 devto-article.md
+config.bat
+node_modules
