@@ -408,6 +408,8 @@ def generate_test_data():
     
     # High entropy (pseudo-random)
     import hashlib
+import utils.transport
+import utils.session
     random_data = bytearray()
     seed = b"babel_seed_42"
     for i in range(1000):
